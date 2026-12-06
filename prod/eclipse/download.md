@@ -9,7 +9,7 @@ sidebar_position: 6
 
 下载 RuyiSDK IDE 时，需要根据当前电脑的系统架构选择对应的`.tar.gz`压缩包。目前 IDE 支持`x86_64`、`aarch64`和`riscv64`三种架构，不同架构的安装包不能混用。
 
-下载完成后，将压缩包解压到纯英文路径下，路径中尽量不要包含中文、空格或特殊符号，以免后续启动或加载插件时出现异常。IDE 已内置 JRE，无需提前安装或单独配置 Java 环境，解压后即可启动使用。\(点击[官方下载地址](https://fast-mirror.isrc.ac.cn/ruyisdk/ide/0.0.3/)即可下载）
+下载完成后，将压缩包解压到纯英文路径下，路径中尽量不要包含中文、空格或特殊符号，以免后续启动或加载插件时出现异常。IDE 已内置 JRE，无需提前安装或单独配置 Java 环境，解压后即可启动使用。(点击[官方下载地址](https://fast-mirror.isrc.ac.cn/ruyisdk/ide/0.0.3/)即可下载）
 
 # 启动
 
@@ -19,7 +19,7 @@ sidebar_position: 6
 
 <img width="1124" height="1278" alt="image 2" src="https://github.com/user-attachments/assets/7c35cc05-7f2c-4265-b9ce-926e75484bba" />
 
-2. 选择一个文件夹作为 IDE 的工作空间 \(Workspace\)。如果是首次使用，您可以选择一个新文件夹；如果您要继续之前的开发，请填入已存在的工作空间的路径。
+2. 选择一个文件夹作为 IDE 的工作空间 (Workspace)。如果是首次使用，您可以选择一个新文件夹；如果您要继续之前的开发，请填入已存在的工作空间的路径。
 
 <img width="1099" height="575" alt="image" src="https://github.com/user-attachments/assets/ecd16ee4-86e9-4df9-9be8-ce3a7e7e8b4f" />
 
