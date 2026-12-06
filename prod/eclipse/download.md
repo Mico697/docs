@@ -17,22 +17,26 @@ sidebar_position: 6
 
 1. 将`.tar.gz`压缩包压缩，在释放出的 ruyisdk 文件夹中双击`ruyisdk`以启动 IDE。
 
-<img width="1124" height="1278" alt="image 2" src="https://github.com/user-attachments/assets/7c35cc05-7f2c-4265-b9ce-926e75484bba" />
+
+![image](./assets/download-01.PNG)
 
 2. 选择一个文件夹作为 IDE 的工作空间 (Workspace)。如果是首次使用，您可以选择一个新文件夹；如果您要继续之前的开发，请填入已存在的工作空间的路径。
 
-<img width="1099" height="575" alt="image" src="https://github.com/user-attachments/assets/ecd16ee4-86e9-4df9-9be8-ce3a7e7e8b4f" />
+
+![image](./assets/download-02.PNG)
 
 3. 完成工作空间的选择后，单击 Launch 按钮就可以进入 IDE 了。
 
-<img width="1920" height="1440" alt="image 3" src="https://github.com/user-attachments/assets/7c24b4a3-c5bb-4236-bb78-28b8be6e6725" />
+![image](./assets/download-04.png)
 
 ## 二、在 Ubuntu 环境下通过终端启用
 
 1. 也可在 Ubuntu 环境下启动 IDE 。
 
-<img width="957" height="341" alt="68f9464b78fe2b05f404b4984583869b" src="https://github.com/user-attachments/assets/4746df35-90fc-41ca-aea0-522ec4ed3aa0" />
+
+![image](./assets/download-03.png)
 
 2. 解压完成后，打开终端并进入`ruyisdk`文件夹，执行 `./ruyisdk`启动 IDE，如图所示。通过终端启动可以直接查看运行输出。如果启动失败，也能根据终端中的报错信息进行排查
 
-<img width="562" height="308" alt="image 1" src="https://github.com/user-attachments/assets/035d138a-daaa-4d96-90ba-755a5674ea3b" />
+
+![image](./assets/download-05.png)
