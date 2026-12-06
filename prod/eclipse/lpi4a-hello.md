@@ -21,21 +21,21 @@ sidebar_position: 5
 
 - IDE: Eclipse IDE for Embedded C/C++ Developers 2026-06 (4.40.0)
 
-<img width="347" height="297" alt="image 3" src="https://github.com/user-attachments/assets/8dbfcaef-39c7-41cc-9b78-338ad6496a4d" />
+![image](assets/case-lpi4a-01.png)
 
 # 二、新建 C/C++ 项目
 
 启动 IDE，依次展开顶部菜单栏的 "File" - "New"，在 "C/C++ Project" 窗口中单击 "C++ Managed Build" 向导。
 
-<img width="349" height="335" alt="image 1" src="https://github.com/user-attachments/assets/09750822-cd42-438e-bcd4-cbab09f664ef" />
+![image](assets/case-lpi4a-02.png)
 
 在 "C++ Project" 页面的 "Project type" 中选择 "Executable" - "Hello World RISC-V C++ Project"，"Toolchains" 选择 "RISC-V Cross GCC"。
 
-<img width="425" height="488" alt="5d4fe0bf45fb3999cbc3f0ea40572862" src="https://github.com/user-attachments/assets/150f1493-e823-4d3d-aa17-b2aa35cbf5b7" />
+![image](assets/case-lpi4a-03.png)
 
 清空 "Basic Settings" 页面中提供的链接器参数 "Linker other options"。
 
-<img width="425" height="491" alt="b92b6363e02ab46df995c1a46c24e701" src="https://github.com/user-attachments/assets/b5716fa9-cebe-4c9f-90ad-4c6a8696339e" />
+![image](assets/case-lpi4a-04.png)
 
 在 "GNU RISC-V Cross Toolchain" 页面不需要做任何配置，直接单击 "Finish"。
 
@@ -47,25 +47,25 @@ sidebar_position: 5
 >
 >
 
-<img width="655" height="385" alt="c7542d25cbc9362042f6a655c2312471" src="https://github.com/user-attachments/assets/f89c5cf1-84f6-43c2-98cf-84e96f3d25dc" />
+![image](assets/case-lpi4a-05.png)
 
 点击 "Next" ，进入下一页查看确认无误之后点击 "Finish"。
 
-<img width="655" height="383" alt="9408bbcf64368fe152a8a3557fded4e8" src="https://github.com/user-attachments/assets/485745ed-e8a6-45f7-b52b-4af002edbe14" />
+![image](assets/case-lpi4a-06.png)
 
 # 四、应用虚拟环境并构建项目
 
 在 "Project Explorer" 中右键单击刚才的项目，在 "RuyiSDK" 中单击 "Apply Venv..." 打开 "Apply venv" 窗口。在列表中选择虚拟环境并单击 "OK"。
 
-<img width="560" height="296" alt="4e7dbde64c53e7307d93d6ef900340f0" src="https://github.com/user-attachments/assets/f4b0decb-e5d6-4d76-862b-08949c8be7e6" />
+![image](assets/case-lpi4a-07.png)
 
 请留意提示框中包含的 Run 与 Debug 启动配置的名称。
 
-<img width="660" height="402" alt="image" src="https://github.com/user-attachments/assets/1ae0ee85-b845-46a4-9f31-ed2da117fd05" />
+![image](assets/case-lpi4a-08.png)
 
 在 "Project Explorer" 中右键单击刚才的项目，单击 "Build Project"，即可查看构建成果。
 
-<img width="560" height="305" alt="image 4" src="https://github.com/user-attachments/assets/53511b06-9590-4b82-8f08-84f10da7c49f" />
+![image](assets/case-lpi4a-09.png)
 
 项目构建成功，生成文件名以 ".elf" 结尾的可执行程序。
 
