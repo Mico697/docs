@@ -21,21 +21,21 @@ sidebar_position: 5
 
 - IDE: Eclipse IDE for Embedded C/C++ Developers 2026-06 (4.40.0)
 
-![image](assets/case-lpi4a-01.png)
+![image](./assets/case-lpi4a-01.png)
 
 # 二、新建 C/C++ 项目
 
 启动 IDE，依次展开顶部菜单栏的 "File" - "New"，在 "C/C++ Project" 窗口中单击 "C++ Managed Build" 向导。
 
-![image](assets/case-lpi4a-02.png)
+![image](./assets/case-lpi4a-02.png)
 
 在 "C++ Project" 页面的 "Project type" 中选择 "Executable" - "Hello World RISC-V C++ Project"，"Toolchains" 选择 "RISC-V Cross GCC"。
 
-![image](assets/case-lpi4a-03.png)
+![image](./assets/case-lpi4a-03.png)
 
 清空 "Basic Settings" 页面中提供的链接器参数 "Linker other options"。
 
-![image](assets/case-lpi4a-04.png)
+![image](./assets/case-lpi4a-04.png)
 
 在 "GNU RISC-V Cross Toolchain" 页面不需要做任何配置，直接单击 "Finish"。
 
@@ -47,25 +47,25 @@ sidebar_position: 5
 >
 >
 
-![image](assets/case-lpi4a-05.png)
+![image](./assets/case-lpi4a-05.png)
 
 点击 "Next" ，进入下一页查看确认无误之后点击 "Finish"。
 
-![image](assets/case-lpi4a-06.png)
+![image](./assets/case-lpi4a-06.png)
 
 # 四、应用虚拟环境并构建项目
 
 在 "Project Explorer" 中右键单击刚才的项目，在 "RuyiSDK" 中单击 "Apply Venv..." 打开 "Apply venv" 窗口。在列表中选择虚拟环境并单击 "OK"。
 
-![image](assets/case-lpi4a-07.png)
+![image](./assets/case-lpi4a-07.png)
 
 请留意提示框中包含的 Run 与 Debug 启动配置的名称。
 
-![image](assets/case-lpi4a-08.png)
+![image](./assets/case-lpi4a-08.png)
 
 在 "Project Explorer" 中右键单击刚才的项目，单击 "Build Project"，即可查看构建成果。
 
-![image](assets/case-lpi4a-09.png)
+![image](./assets/case-lpi4a-09.png)
 
 项目构建成功，生成文件名以 ".elf" 结尾的可执行程序。
 
@@ -75,11 +75,12 @@ sidebar_position: 5
 
 在 IDE 顶部工具栏中找到绿色播放按钮，单击其右侧的向下箭头，再单击 "Run Configurations..." 打开 "Run Configurations" 窗口。在左侧列表中展开 "C/C++ Application"，找到与刚才的项目和虚拟环境关联的条目。单击 "Run" 运行构建出的程序。
 
-<img width="473" height="92" alt="image 2" src="https://github.com/user-attachments/assets/278a8192-140d-43e7-82e3-67b4f5100f41" />
+![image](./assets/cases-lpi4a-12.png)
 
-<img width="601" height="415" alt="89a9c7a00051203089bc4264cabdcf07" src="https://github.com/user-attachments/assets/24ffab07-27b8-4781-9e83-d21100088d82" />
+![image](./assets/case-lpi4a-10.png)
 
-<img width="563" height="304" alt="32dcda620d56f5895ae9fd6f38adb28d" src="https://github.com/user-attachments/assets/21819c7e-41de-4b4a-9eb3-2a2d9e6f0c63" />
+
+![image](./assets/cases-lpi4a-13.png)
 
 程序最终执行成功。
 
@@ -87,9 +88,11 @@ sidebar_position: 5
 
 在 IDE 顶部工具栏中找到绿色昆虫按钮，单击其右侧的向下箭头，再单击 "Debug Configurations..." 打开 "Debug Configurations" 窗口。在左侧列表中展开 "C/C++ Remote Application"，找到与刚才的项目和虚拟环境关联的条目。单击 "Debug" 调试构建出的程序。
 
-<img width="602" height="409" alt="2bce902c414ffb688b197e8fe46ef5ea" src="https://github.com/user-attachments/assets/6bc2dd06-fd4e-4b97-861d-aee906c9ddac" />
 
-<img width="562" height="311" alt="d6ed68b4346d64c3f8e61851756d33e9" src="https://github.com/user-attachments/assets/b8ec2419-ac42-4af0-bb45-d7b789fd7aeb" />
+![image](./assets/case-lpi4a-11.png)
+
+
+![image](./assets/cases-lpi4a-14.png)
 
 # 六、问题记录
 
