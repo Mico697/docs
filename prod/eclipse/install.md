@@ -12,18 +12,14 @@ RuyiSDK Eclipse 插件主要是为了增强面向 RISC-V 的开发能力，建�
 > Eclipse IDE for Embedded C/C++ Developers 的安装：可参考 [Eclipse 官方使用说明](https://help.eclipse.org/latest/index.jsp)文档。
 >
 > RuyiSDK IDE for Eclispe 的安装：参考[RuyiSDK IDE for Eclipse 下载安装](https://lcnb7l857vsj.feishu.cn/wiki/FfaUw0hL1ia8K6k11tocTUNKnTe)。
->
->
 
 ## 应用市场安装（推荐）
 
 1. 展开顶部菜单栏的 "Help"，单击 "Eclipse Marketplace..."，打开 "Eclipse Marketplace" 窗口。
 
-
 ![image](./assets/install-eclipse-marketplace.png)
 
 2. 在 "Find" 搜索框中输入 "ruyisdk"，点击右侧的 "Go" 按钮进行检索，在搜索结果中找到 "RuyiSDK v0.1.6"，单击条目右侧的 "Install" 按钮。
-
 
 ![image](./assets/install-ruyisdk.png)
 
@@ -42,7 +38,6 @@ RuyiSDK Eclipse 插件主要是为了增强面向 RISC-V 的开发能力，建�
 - Name: `RuyiSDK Updates (GitHub)`
 
 - Location: `https://ruyisdk.github.io/ruyisdk-eclipse-plugins/`
-
 
 ![image](./assets/install-online.png)
 
